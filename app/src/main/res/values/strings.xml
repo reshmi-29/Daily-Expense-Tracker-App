@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Daily_Expense_Tracker</string>
+    <string-array name="expense_categories">
+        <item>Food</item>
+        <item>Transport</item>
+        <item>Shopping</item>
+        <item>Entertainment</item>
+        <item>Bills</item>
+        <item>Others</item>
+    </string-array>
+</resources>
